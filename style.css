@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(43, 18, 1);
+}
+
+header {
+    background-image: url("./forras/kepek/library_header_banner.png");
+    background-size: cover;
+    height: 400px;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.overlay {
+    background: rgba(255, 255, 255, 0.3);
+    text-align: center;
+}
+
+.cards {
+    margin-top: 40px;
+}
+
+.card{
+    background-color: rgba(119, 57, 29, 0.3);
+    border-radius: 8px;
+
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+/* A táblázat egyedi stílusa */
+.kutyas-tabla {
+    --hatter-szin: rgb(134, 81, 11);
+    --csikos-szin: #c06029; /* Kicsit sötétebb aquamarine */
+}
+
+/* Minden cella alapértelmezett háttere */
+.kutyas-tabla th, 
+.kutyas-tabla td {
+    background-color: var(--hatter-szin) !important;
+    color: #3d2300 !important; /* Sötétzöld szöveg a jobb olvashatóságért */
+}
+
+/* A sávos (striped) sorok felülírása */
+.kutyas-tabla.table-striped tbody tr:nth-of-type(odd) td {
+    background-color: var(--csikos-szin) !important;
+}
+
+/* A rámutatás (hover) effektus javítása */
+.kutyas-tabla.table-hover tbody tr:hover td {
+    background-color: #dfa253 !important;
+}

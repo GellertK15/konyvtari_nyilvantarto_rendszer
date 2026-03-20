@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Új kutya</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./bootstrap/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand btn btn-light text-dark me-2" href="./index.html">Vissza a főoldalra</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav w-100 justify-content-around">
+                    <li class="nav-item">
+                        <a class="nav-link" href="./konyvek_listaja.html">Könyvek listája</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./uj_konyv.html">Új könyv</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./boritokep_modositas.html">Borító módosítása</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container d-flex flex-column align-items-center mt-4">
+
+        <h2 class="text-center mb-4 text-white">Új könyv felvétele</h2>
+    
+        <form class="w-100" style="max-width: 400px;">
+    
+            <div class="mb-3">
+                <label class="form-label text-white">Könyv címe</label>
+                <input type="text" class="form-control bg-white text-dark border-secondary">
+            </div>
+    
+            <div class="mb-3">
+                <label class="form-label text-white">Szerző</label>
+                <input type="text" class="form-control bg-white text-dark border-secondary">
+            </div>
+    
+            <div class="row">
+    
+                <div class="col-md-6 mb-3">
+                    <label class="form-label text-white">Kiadás éve</label>
+                    <input type="number" class="form-control bg-white text-dark border-secondary">
+                </div>
+    
+                <div class="col-md-6 mb-3">
+                    <label class="form-label text-white">Műfaj</label>
+                    <input type="text" class="form-control bg-white text-dark border-secondary">
+                </div>
+    
+            </div>
+    
+            <div class="mb-3">
+                <label class="form-label text-white">Borító linkje</label>
+                <input type="text" class="form-control bg-white text-dark border-secondary" placeholder="kepek/konyv.jpg">
+            </div>
+    
+            <button class="btn btn-warning w-100">
+                Mentés
+            </button>
+    
+        </form>
+    
+    </div>
+
+</body>
+
+</html>
